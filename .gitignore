@@ -1,0 +1,28 @@
+# Keep project instructions and working notes outside the repository
+/AGENTS.md
+/notes/
+/.agents/
+
+# Local settings and credentials
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+.vscode/
+.idea/
+
+# Build output and installed packages
+node_modules/
+dist/
+target/
+src-tauri/gen/
+
+# Local data and recordings
+*.log
+*.db*
+*.sqlite*
+*.mp4
+*.mkv
+*.avi
+*.webm

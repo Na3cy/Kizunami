@@ -1,0 +1,15 @@
+name: Project task
+description: Describe one piece of work.
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What should change and why?
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: How will we know it works?
+    validations:
+      required: true
