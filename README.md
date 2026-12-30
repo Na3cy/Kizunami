@@ -1,6 +1,6 @@
 # Kizunami
 
-Kizunami is a Windows app in development that automatically tracks the anime you watch on your PC, wherever you watch it. That means downloaded episodes and streaming sites.
+Kizunami is a Windows app in development. The goal is to automatically track the anime you watch on your PC, wherever you watch it, starting with downloaded episodes and later streaming sites where possible.
 
 ## Where it will work
 
@@ -13,7 +13,7 @@ The project is in setup. There is no app to install or run yet.
 
 ## Planned features
 
-- Pick up where you left off with progress for each show.
+- See which episode you're on for each show.
 - Count time spent watching, accounting for pauses, skips and rewatches.
 - Correct a mistaken match or add an episode manually.
 - Search your watch history and see hours watched and weekly streaks.
