@@ -12,11 +12,11 @@ You watch anime like you always do. Kizunami sits quietly in your tray, works ou
 
 The name mixes the Japanese words *kizuna* (the bonds between people) and *nami* (wave).
 
-## Where it will work
+## Where we plan to test tracking
 
-- [ ] Netflix and Crunchyroll (first, still being tested)
+- [ ] Netflix and another streaming site (first to test, support unconfirmed)
 - [ ] Downloaded episodes in VLC (next)
-- [ ] More streaming sites, such as Prime Video (later)
+- [ ] Crunchyroll and other streaming sites (later)
 
 ## Planned features
 
