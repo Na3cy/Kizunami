@@ -12,4 +12,10 @@ Open a [Project task](https://github.com/Na3cy/kizunami/issues/new?template=task
 
 ## Open a pull request
 
-Fork the repository and create a branch from the latest `main`. Keep the change focused on one issue. Open a pull request against `main`, link the issue and explain why the change helps. Include the steps you tried, the results and anything you could not test.
+Create a branch from the latest `main` in your fork or, if you have write access, in this repository. Keep the change focused on one issue. Open a pull request against `main`, link the issue and explain why the change helps. Include the steps you tried, the results and anything you could not test.
+
+## Review and merge
+
+The collaborator reviews the owner's pull requests, and the owner reviews the collaborator's. For outside contributions, ask a maintainer to review.
+
+Changes to `main` require a pull request and one approval. Wait for the owner's explicit go-ahead before merging. Only the owner may skip the approval in an emergency. A pull request is still required.
