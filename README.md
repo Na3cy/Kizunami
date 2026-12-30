@@ -1,11 +1,12 @@
 # Kizunami
 
-Kizunami is a Windows app in development. The goal is to automatically track the anime you watch on your PC, wherever you watch it, starting with downloaded episodes and later streaming sites where possible.
+Kizunami is a Windows app in development. The goal is to automatically track the anime you watch on your PC, wherever you watch it.
 
 ## Where it will work
 
-- **Downloaded episodes:** Files played in VLC will be one of the first sources Kizunami tracks.
-- **Streaming sites:** Tracking on sites such as Netflix, Crunchyroll and Prime Video is planned for later. How tracking would work on each site is still open, and support for individual sites is unconfirmed.
+- **First:** We'll test whether Kizunami can track episodes on Netflix and Crunchyroll. How to do this is still open, and support for either site is unconfirmed.
+- **Next:** We'll test downloaded episodes played in VLC.
+- **Later:** We'll explore other streaming sites such as Prime Video.
 
 ## Status
 
@@ -31,9 +32,9 @@ The first version will keep your watch history and settings on your PC. It will 
 
 1. Set up the project and development tools.
 2. Build the Windows app, tray controls, storage and installer.
-3. Test automatic tracking with downloaded episodes in VLC.
+3. Test episode tracking on Netflix and Crunchyroll first, then with downloaded episodes in VLC.
 4. Build the personal dashboard and prepare the first local release.
-5. Explore optional syncing and streaming sites after the first release.
+5. Explore optional syncing and additional streaming sites after the first release.
 
 See the [milestones](https://github.com/Na3cy/kizunami/milestones) for details.
 To get involved, read [Contributing](CONTRIBUTING.md) or [report a security problem privately](SECURITY.md).
