@@ -2,7 +2,7 @@
 
 [![license MIT](https://img.shields.io/badge/license-MIT-7C3AED)](LICENSE) ![platform Windows](https://img.shields.io/badge/platform-Windows-38BDF8) ![status in development](https://img.shields.io/badge/status-in%20development-DB2777)
 
-**A fitness tracker, but for anime.** Press play and Kizunami keeps up with your episodes, hours and streaks. No lists to update, no ads, just anime.
+**Kizunami is an anime tracker for Windows.** The goal is to record your episodes, watch time and streaks automatically, so you can pick up where you left off.
 
 > **Status:** very early development. There is no app to download yet. Everything below is the plan, and boxes get ticked as things really work.
 
