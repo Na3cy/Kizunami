@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/kizunami-logo.svg" width="240" alt="Kizunami logo">
+</p>
+
 # Kizunami
 
 [![license MIT](https://img.shields.io/badge/license-MIT-7C3AED)](LICENSE) ![platform Windows](https://img.shields.io/badge/platform-Windows-38BDF8) ![status in development](https://img.shields.io/badge/status-in%20development-DB2777)
