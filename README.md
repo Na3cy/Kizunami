@@ -1,44 +1,54 @@
 # Kizunami
 
-Kizunami is a Windows app in development. The goal is to automatically track the anime you watch on your PC, wherever you watch it.
+[![license MIT](https://img.shields.io/badge/license-MIT-7C3AED)](LICENSE) ![platform Windows](https://img.shields.io/badge/platform-Windows-38BDF8) ![status in development](https://img.shields.io/badge/status-in%20development-DB2777)
+
+**A fitness tracker, but for anime.** Press play and Kizunami keeps up with your episodes, hours and streaks. No lists to update, no ads, just anime.
+
+> **Status:** very early development. There is no app to download yet. Everything below is the plan, and boxes get ticked as things really work.
+
+## The idea
+
+You watch anime like you always do. Kizunami sits quietly in your tray, works out what you're watching and turns it into your history, your stats and your streaks. Later, your friends join in.
+
+The name mixes the Japanese words *kizuna* (the bonds between people) and *nami* (wave).
 
 ## Where it will work
 
-- **First:** We'll test whether Kizunami can track episodes on Netflix and Crunchyroll. How to do this is still open, and support for either site is unconfirmed.
-- **Next:** We'll test downloaded episodes played in VLC.
-- **Later:** We'll explore other streaming sites such as Prime Video.
-
-## Status
-
-The project is in setup. There is no app to install or run yet.
+- [ ] Netflix and Crunchyroll (first, still being tested)
+- [ ] Downloaded episodes in VLC (next)
+- [ ] More streaming sites, such as Prime Video (later)
 
 ## Planned features
 
-- See which episode you're on for each show.
-- Count time spent watching, accounting for pauses, skips and rewatches.
-- Correct a mistaken match or add an episode manually.
-- Search your watch history and see hours watched and weekly streaks.
-- Back up, restore and export your history.
+**First version, just for you**
 
-## Technology
+- [ ] Automatic episode tracking while you watch
+- [ ] A dashboard with every show and the episode you're on
+- [ ] Watch history, hours watched and weekly streaks
+- [ ] Fix a wrong match or add an episode by hand
+- [ ] Back up, restore and export your history
+- [ ] Light on your PC, and out of the way in the tray
 
-The planned Windows app uses Rust for tracking, Tauri 2 for the window and system tray, Svelte 5 with TypeScript for the interface, and SQLite for local storage.
+**Later, with friends**
+
+- [ ] See what your friends are watching and how far they are
+- [ ] Watch together and have it count for the group
+- [ ] Weekly competitions and recaps
+- [ ] Solo and group ranks
+- [ ] Private leagues, predictions and seasons
 
 ## Privacy
 
-The first version will keep your watch history and settings on your PC. It will work without an account, a server or a cloud service.
+The first version keeps your watch history on your PC. No account, no server, no cloud.
 
-## Roadmap
+## Built with
 
-1. Set up the project and development tools.
-2. Build the Windows app, tray controls, storage and installer.
-3. Test episode tracking on Netflix and Crunchyroll first, then with downloaded episodes in VLC.
-4. Build the personal dashboard and prepare the first local release.
-5. Explore optional syncing and additional streaming sites after the first release.
+Rust, Tauri 2, Svelte 5, TypeScript and SQLite.
 
-See the [milestones](https://github.com/Na3cy/kizunami/milestones) for details.
-To get involved, read [Contributing](CONTRIBUTING.md) or [report a security problem privately](SECURITY.md).
+## Want to help?
+
+This is a personal project, made for fun and to learn, but help is very welcome. Ideas, testing, design and code all count. Start with [Contributing](CONTRIBUTING.md), look at the [milestones](https://github.com/Na3cy/kizunami/milestones) or [open an issue](https://github.com/Na3cy/kizunami/issues). Found a security problem? [Report it privately](SECURITY.md).
 
 ## Licence
 
-Kizunami is open source under the [MIT Licence](LICENSE).
+[MIT](LICENSE)
