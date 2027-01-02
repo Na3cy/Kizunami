@@ -1,7 +1,12 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
+mod storage;
 mod tray;
 mod window;
+
+use std::sync::Mutex;
+
+use tauri::Manager;
 
 #[derive(Debug, thiserror::Error)]
 enum StartupError {
@@ -15,6 +20,8 @@ fn main() {
             window::open(app)
         }))
         .setup(|app| {
+            let database = storage::open(&app.path().app_local_data_dir()?)?;
+            app.manage(Mutex::new(database));
             tray::install(app.handle())?;
             Ok(())
         });
